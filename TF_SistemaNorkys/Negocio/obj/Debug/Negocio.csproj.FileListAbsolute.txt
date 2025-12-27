@@ -1,0 +1,12 @@
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\bin\Debug\Negocio.dll
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\bin\Debug\Negocio.pdb
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\bin\Debug\Datos.dll
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\bin\Debug\EntityFramework.dll
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\bin\Debug\Datos.pdb
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\bin\Debug\Datos.dll.config
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\bin\Debug\EntityFramework.xml
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\obj\Debug\Negocio.csproj.AssemblyReference.cache
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\obj\Debug\Negocio.csproj.Up2Date
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\obj\Debug\Negocio.dll
+X:\C# 2025 XD\TF_SistemaNorkys\Negocio\obj\Debug\Negocio.pdb

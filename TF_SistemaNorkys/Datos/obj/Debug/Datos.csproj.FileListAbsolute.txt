@@ -1,0 +1,12 @@
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\bin\Debug\Datos.dll.config
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\bin\Debug\Datos.dll
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\bin\Debug\Datos.pdb
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\bin\Debug\EntityFramework.dll
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\bin\Debug\EntityFramework.SqlServer.dll
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\bin\Debug\EntityFramework.xml
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\bin\Debug\EntityFramework.SqlServer.xml
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\obj\Debug\Datos.csproj.Up2Date
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\obj\Debug\Datos.dll
+X:\C# 2025 XD\TF_SistemaNorkys\Datos\obj\Debug\Datos.pdb

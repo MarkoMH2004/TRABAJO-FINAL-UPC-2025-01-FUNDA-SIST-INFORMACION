@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="88bfb4ba6f9e4743921f5fd5a7aea31d" Name="Diagram1" ZoomLevel="97">
+        <EntityTypeShape EntityType="ModelEF.Cliente" Width="1.5" PointX="6" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.DetalleVenta" Width="1.5" PointX="5.25" PointY="12.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.Empleado" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.Inventario" Width="1.5" PointX="5.25" PointY="7.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ModelEF.Producto" Width="1.5" PointX="3" PointY="9.625" IsExpanded="true" />
+        <AssociationConnector Association="ModelEF.FK_DetalleVenta_Producto" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_Inventario_Empleado" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_Producto_Empleado" ManuallyRouted="false" />
+        <AssociationConnector Association="ModelEF.FK_Inventario_Producto" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="ModelEF.Venta" Width="1.5" PointX="8.25" PointY="7" />
+        <AssociationConnector Association="ModelEF.FK_Venta_Cliente" />
+        <AssociationConnector Association="ModelEF.FK_DetalleVenta_Venta" />
+        <AssociationConnector Association="ModelEF.FK_Venta_Empleado" />
+        <AssociationConnector Association="ModelEF.FK_Venta_Producto" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

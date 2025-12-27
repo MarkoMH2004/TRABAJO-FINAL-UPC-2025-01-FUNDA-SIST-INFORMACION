@@ -1,0 +1,621 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "X:\\C# 2025 XD\\TF_SistemaNorkys\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\forminicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\forminicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formcierre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formcierre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formcierre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formcierre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\negocio\\ndetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|solutionrelative:negocio\\ndetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|x:\\c# 2025 xd\\tf_sistemanorkys\\datos\\ddetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|solutionrelative:datos\\ddetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\forminventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\forminventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\negocio\\nventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|solutionrelative:negocio\\nventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\datos\\dventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|solutionrelative:datos\\dventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\negocio\\ncliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|solutionrelative:negocio\\ncliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\datos\\dcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|solutionrelative:datos\\dcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\datos\\dempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|solutionrelative:datos\\dempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\negocio\\ninventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|solutionrelative:negocio\\ninventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\datos\\dinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|solutionrelative:datos\\dinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\forminicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\forminicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formmodificarinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formmodificarinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formmodificarinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formmodificarinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\forminventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\forminventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formmodificarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formmodificarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formmodificarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formmodificarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\datos\\modelef.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|solutionrelative:datos\\modelef.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\negocio\\nproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|solutionrelative:negocio\\nproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\datos\\dproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|solutionrelative:datos\\dproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\formcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\formcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\presentacion\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B1BF4A55-59B4-4A9D-9C06-A7DE851AD5DC}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\negocio\\nempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC7AA27-07EB-4240-A0D4-8794F0B1D454}|Negocio\\Negocio.csproj|solutionrelative:negocio\\nempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|X:\\C# 2025 XD\\TF_SistemaNorkys\\datos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{869BF3E6-F31D-4BDD-BD5B-01DB0B80C82C}|Datos\\Datos.csproj|solutionrelative:datos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormVentas.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormVentas.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormVentas.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormVentas.cs",
+              "RelativeToolTip": "Presentacion\\FormVentas.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAUwFoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:25:07.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormCierre.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormCierre.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormCierre.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormCierre.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormCierre.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:51:45.445Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormCierre.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormCierre.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormCierre.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormCierre.cs",
+              "RelativeToolTip": "Presentacion\\FormCierre.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:16:10.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormInicio.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormInicio.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormInicio.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormInicio.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormInicio.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:09:19.182Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormReporte.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormReporte.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormReporte.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormReporte.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormReporte.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T17:55:22.188Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormVentas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormVentas.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormVentas.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormVentas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormVentas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:04:43.828Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NDetalleVenta.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NDetalleVenta.cs",
+              "RelativeDocumentMoniker": "Negocio\\NDetalleVenta.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NDetalleVenta.cs",
+              "RelativeToolTip": "Negocio\\NDetalleVenta.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:20:57.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DDetalleVenta.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DDetalleVenta.cs",
+              "RelativeDocumentMoniker": "Datos\\DDetalleVenta.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DDetalleVenta.cs",
+              "RelativeToolTip": "Datos\\DDetalleVenta.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAoAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:19:03.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormDetalleVenta.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormDetalleVenta.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormDetalleVenta.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormDetalleVenta.cs",
+              "RelativeToolTip": "Presentacion\\FormDetalleVenta.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:17:25.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormDetalleVenta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormDetalleVenta.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormDetalleVenta.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormDetalleVenta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormDetalleVenta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T16:16:26.726Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormInventario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormInventario.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormInventario.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormInventario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormInventario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T16:37:11.927Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NVenta.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NVenta.cs",
+              "RelativeDocumentMoniker": "Negocio\\NVenta.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NVenta.cs",
+              "RelativeToolTip": "Negocio\\NVenta.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwCgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:22:21.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DVenta.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DVenta.cs",
+              "RelativeDocumentMoniker": "Datos\\DVenta.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DVenta.cs",
+              "RelativeToolTip": "Datos\\DVenta.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAAAHIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:20:11.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NCliente.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NCliente.cs",
+              "RelativeDocumentMoniker": "Negocio\\NCliente.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NCliente.cs",
+              "RelativeToolTip": "Negocio\\NCliente.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:20:39.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DCliente.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DCliente.cs",
+              "RelativeDocumentMoniker": "Datos\\DCliente.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DCliente.cs",
+              "RelativeToolTip": "Datos\\DCliente.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:18:45.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DEmpleado.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DEmpleado.cs",
+              "RelativeDocumentMoniker": "Datos\\DEmpleado.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DEmpleado.cs",
+              "RelativeToolTip": "Datos\\DEmpleado.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:19:21.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormReporte.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormReporte.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormReporte.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormReporte.cs",
+              "RelativeToolTip": "Presentacion\\FormReporte.cs",
+              "ViewState": "AQIAAIIAAAAAAAAAAAAcwJ0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:24:24.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NInventario.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NInventario.cs",
+              "RelativeDocumentMoniker": "Negocio\\NInventario.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NInventario.cs",
+              "RelativeToolTip": "Negocio\\NInventario.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwCYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:21:33.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DInventario.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DInventario.cs",
+              "RelativeDocumentMoniker": "Datos\\DInventario.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DInventario.cs",
+              "RelativeToolTip": "Datos\\DInventario.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAAAG8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:19:41.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormInicio.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormInicio.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormInicio.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormInicio.cs",
+              "RelativeToolTip": "Presentacion\\FormInicio.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAAABcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:18:47.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormModificarInventario.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormModificarInventario.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormModificarInventario.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormModificarInventario.cs",
+              "RelativeToolTip": "Presentacion\\FormModificarInventario.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD4AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:21:48.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormModificarInventario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormModificarInventario.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormModificarInventario.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormModificarInventario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormModificarInventario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T17:18:34.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormInventario.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormInventario.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormInventario.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormInventario.cs",
+              "RelativeToolTip": "Presentacion\\FormInventario.cs",
+              "ViewState": "AQIAAEkAAAAAAAAAAAAAAGEAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:21:19.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormModificarProducto.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormModificarProducto.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormModificarProducto.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormModificarProducto.cs",
+              "RelativeToolTip": "Presentacion\\FormModificarProducto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADEAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:22:17.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormModificarProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormModificarProducto.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormModificarProducto.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormModificarProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormModificarProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T17:29:51.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FormProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormProducto.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormProducto.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T17:38:32.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FormEmpleado.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormEmpleado.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormEmpleado.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormEmpleado.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormEmpleado.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T16:21:04.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FormCliente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormCliente.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormCliente.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormCliente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\FormCliente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:59:05.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ModelEF.edmx [Diagram1]",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\ModelEF.edmx",
+              "RelativeDocumentMoniker": "Datos\\ModelEF.edmx",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\ModelEF.edmx [Diagram1]",
+              "RelativeToolTip": "Datos\\ModelEF.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-07-06T22:06:12.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "NProducto.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NProducto.cs",
+              "RelativeDocumentMoniker": "Negocio\\NProducto.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NProducto.cs",
+              "RelativeToolTip": "Negocio\\NProducto.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAwwC8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:21:55.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DProducto.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DProducto.cs",
+              "RelativeDocumentMoniker": "Datos\\DProducto.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\DProducto.cs",
+              "RelativeToolTip": "Datos\\DProducto.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAUwGcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:19:54.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FormProducto.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormProducto.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormProducto.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormProducto.cs",
+              "RelativeToolTip": "Presentacion\\FormProducto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:23:38.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FormEmpleado.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormEmpleado.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormEmpleado.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormEmpleado.cs",
+              "RelativeToolTip": "Presentacion\\FormEmpleado.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAwwE8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:17:55.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FormCliente.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormCliente.cs",
+              "RelativeDocumentMoniker": "Presentacion\\FormCliente.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\FormCliente.cs",
+              "RelativeToolTip": "Presentacion\\FormCliente.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAE4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T18:16:36.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "App.config",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\App.config",
+              "RelativeDocumentMoniker": "Presentacion\\App.config",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Presentacion\\App.config",
+              "RelativeToolTip": "Presentacion\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-06T15:17:44.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "NEmpleado.cs",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NEmpleado.cs",
+              "RelativeDocumentMoniker": "Negocio\\NEmpleado.cs",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Negocio\\NEmpleado.cs",
+              "RelativeToolTip": "Negocio\\NEmpleado.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T15:21:13.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "App.Config",
+              "DocumentMoniker": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\App.Config",
+              "RelativeDocumentMoniker": "Datos\\App.Config",
+              "ToolTip": "X:\\C# 2025 XD\\TF_SistemaNorkys\\Datos\\App.Config",
+              "RelativeToolTip": "Datos\\App.Config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-06T15:17:33.899Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
